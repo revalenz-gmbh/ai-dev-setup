@@ -1,0 +1,44 @@
+# Aider Project Configuration Template
+# Copy to project root: cp ~/ai-dev-setup/.aider.conf.yml /path/to/project/
+#
+# HINWEIS: Shell-Befehle mit /run ausführen, z.B.: /run git status
+
+# Model Configuration (Ollama)
+# qwen3-coder = qwen3.6 with thinking disabled
+model: ollama/qwen3-coder
+
+# Git Integration - Manual control
+auto-commits: false
+dirty-commits: false
+attribute-author: true
+attribute-committer: false
+
+# Auto-read project context files (uncomment/adjust as needed)
+# read:
+#   - CLAUDE.md
+#   - README.md
+#   - CONVENTIONS.md
+
+# Editor behavior - optimized for Qwen3
+edit-format: whole
+stream: false
+pretty: true
+dark-mode: true
+
+# Code style
+suggest-shell-commands: true
+show-diffs: true
+yes-always: true
+
+# Chat history
+chat-history-file: .aider.chat.history.md
+
+# Architect mode disabled - causes verbose output with Qwen3
+architect: false
+
+# Don't auto-lint or auto-test - manual control
+auto-lint: false
+auto-test: false
+
+# Verbose output
+verbose: false

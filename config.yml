@@ -1,0 +1,13 @@
+# AI Dev Setup Configuration
+# Kopiere zu config.local.yml für lokale Anpassungen
+
+# Ollama Server
+ollama_server: "http://10.99.99.220:11434"
+
+# Default Model (muss auf Ollama Server existieren)
+default_model: "ollama/qwen3-coder"
+
+# Alternatives:
+# default_model: "ollama/codellama"
+# default_model: "ollama/deepseek-coder"
+# default_model: "ollama/qwen2.5-coder"
